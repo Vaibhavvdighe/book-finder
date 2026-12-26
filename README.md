@@ -9,6 +9,12 @@ Book Finder helps readers discover books aligned with their interests, preferenc
 
 **[Explore Book Finder](https://ou-book-finder.streamlit.app/)**
 
+## My contribution
+
+This was a six-person academic team project. I developed the complete Streamlit interface and integrated dynamic preference inputs with the team's recommendation-engine outputs to present five personalized book suggestions. The data preparation and recommendation engine were collaborative team work.
+
+[Professional portfolio](https://vaibhavvdighe.github.io/)
+
 ## 🎯 Project Overview
 
 Choosing a book can be overwhelming when readers have thousands of options and limited information about which titles match their preferences.
